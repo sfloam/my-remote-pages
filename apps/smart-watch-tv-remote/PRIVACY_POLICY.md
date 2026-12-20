@@ -17,3 +17,6 @@ To discover and control your TVs on your home network, the App uses:
 ## Your Choices
 - You can remove stored TV pairing credentials anytime using **Forget pairing** in the App.
 - Uninstalling the App removes its locally stored preferences and cached data.
+
+## Contact
+If you have questions about this Privacy Policy, please contact the developer at: [smartwatchtvremote@gmail.com](mailto:smartwatchtvremote@gmail.com).
