@@ -1,8 +1,8 @@
-# Privacy Policy for WatchIt TV Remote
+# Privacy Policy for Smart Watch TV Remote
 
 **Last updated:** December 20, 2026
 
-WatchIt TV Remote ("the App") is designed to control compatible Samsung and Roku smart TVs on your local Wi-Fi network from your Apple Watch.
+Smart Watch TV Remote ("the App") is designed to control compatible Samsung and Roku smart TVs on your local Wi-Fi network from your Apple Watch.
 
 ## Data Collection & Transmission
 - **No developer servers or analytics:** The App does not include third-party advertising SDKs, analytics trackers, or external backend servers.
@@ -17,6 +17,3 @@ To discover and control your TVs on your home network, the App uses:
 ## Your Choices
 - You can remove stored TV pairing credentials anytime using **Forget pairing** in the App.
 - Uninstalling the App removes its locally stored preferences and cached data.
-
-## Contact
-If you have questions about this Privacy Policy, please contact the developer at: `support@yourdomain.com` *(replace with your real contact email before publishing)*.
