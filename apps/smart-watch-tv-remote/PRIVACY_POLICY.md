@@ -18,3 +18,8 @@ Tap **Forget pairing** on the Setup screen to remove your TV's OK for this remot
 
 ## Contact
 If you have questions about this Privacy Policy, please contact the developer at: [smartwatchtvremote@gmail.com](mailto:smartwatchtvremote@gmail.com).
+
+
+---
+
+<p align="center">© 2026 Scott Floam</p>
